@@ -1,3 +1,5 @@
+file jawaban `solver.py`
+
 # SOKA Kit — panduan singkat
 
 ## Cerita
